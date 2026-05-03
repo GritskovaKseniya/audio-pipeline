@@ -1,0 +1,17 @@
+# Models and checkpoints (large files)
+OpenVoice/checkpoints_v2/
+*.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp files
+tests/tmp/
+processed/
+
+# Audio source files (keep only scripts)
+ref/*.mp4
+
+# Python env
+.env
+venv/
